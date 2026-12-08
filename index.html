@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>單位小工具</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141110);--ink:light-dark(#1f1a17,#f2ece6);--soft:light-dark(#6f645c,#b9ada4);--line:light-dark(#e6ddd3,#3d342d)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;padding:32px max(5vw,16px)}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.1;margin:0 0 6px}
+p{color:var(--soft);margin:0 0 24px}
+.apps{display:grid;gap:14px;max-width:560px}
+a{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:22px 22px 20px;min-height:44px}
+a b{display:block;font-size:24px}
+a span{opacity:.9}
+.o{background:#6b4226}
+.b{background:#a87d50}
+a:focus-visible{outline:3px solid #1971c2;outline-offset:3px}
+small{display:block;margin-top:28px;color:var(--soft);max-width:560px}
+</style>
+</head>
+<body>
+<h1>單位小工具</h1>
+<p>點一下打開。手機可以用瀏覽器的「加到主畫面」，之後就像 App 一樣。</p>
+<div class="apps">
+  <a class="o" href="order.html"><b>飲料便當揪團</b><span>開團、點餐、算錢、記錄誰付了</span></a>
+  <a class="b" href="board.html"><b>單位公布欄</b><span>公告和交辦事項，完成後打勾</span></a>
+</div>
+<small>請勿張貼病人資料或其他敏感內容：拿到網址的人都看得到。</small>
+</body>
+</html>
